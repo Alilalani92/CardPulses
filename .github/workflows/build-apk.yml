@@ -13,6 +13,9 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
+      - name: Copy folders to root
+        run: cp -r "Card Pulses/app" . && cp -r "Card Pulses/gradle" .
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
